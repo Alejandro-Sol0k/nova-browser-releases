@@ -1,7 +1,7 @@
 {
-  "version": "0.4.9",
-  "download_url": "https://github.com/Alejandro-Sol0k/nova-browser-releases/releases/download/v0.4.9/NOVA-Browser-Setup-0.4.9.exe",
-  "sha256": "a14148da7948a6c5e08f974d707e81c6d5b0113b33ea1e342459fb3dfffbf1de",
+  "version": "0.5.0",
+  "download_url": "https://github.com/Alejandro-Sol0k/nova-browser-releases/releases/download/v0.5.0/NOVA-Browser-Setup-0.5.0.exe",
+  "sha256": "4f8c7b1713833144322fb6494621cb0344437eeaf44424357d96e9ee4eaf9fb3",
   "mandatory": false,
-  "release_notes": "# NOVA Browser 0.4.9  Primera publicación automatizada de NOVA Browser mediante GitHub Actions.  ### Cambios - Integración del icono oficial de NOVA Browser. - Compilación optimizada para Windows. - Generación automatizada del instalador mediante Inno Setup. - Publicación del instalador y actualización del sistema de actualizaciones automáticas. - Verificación de integridad del instalador mediante SHA-256.  ### Instalación Descarga `NOVA-Browser-Setup-0.4.9.exe` desde los archivos de esta versión e instálalo en Windows.  ### Actualizaciones NOVA Browser utiliza un sistema de actualización automática que verifica la disponibilidad de nuevas versiones y valida la integridad de las descargas."
+  "release_notes": "# NOVA Browser 0.5.0  ### ✨ Novedades - Nueva notificación flotante para informar sobre actualizaciones disponibles. - Diseño moderno con animaciones de entrada y adaptación al tema visual de NOVA. - Nuevas acciones rápidas: **Actualizar ahora**, **Más tarde** y **Detalles**. - La notificación ahora aparece de forma independiente, sin ocupar espacio en la barra de pestañas.  ### ⚙️ Mejoras - Mejor organización de la interfaz de actualización. - Experiencia más intuitiva para instalar nuevas versiones. - Optimización del flujo automatizado de compilación y publicación para Windows. - Mejor integración del sistema de actualizaciones automáticas.  ### 🔄 Actualización NOVA Browser 0.5.0 ya está disponible. Puedes actualizar desde la notificación del navegador o descargar el instalador desde GitHub Releases.  **Gracias por utilizar NOVA Browser.**"
 }
