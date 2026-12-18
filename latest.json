@@ -1,7 +1,7 @@
 {
-  "version": "0.4.8",
-  "download_url": "https://github.com/Alejandro-Sol0k/nova-browser-releases/releases/download/v0.4.8/NOVA-Browser-Setup-0.4.8.exe",
-  "sha256": "D8FB9BD6B301577AA85CCF54ED7BD9567FB7A1B0958F12B1780C1FE17F6EAA6A",
+  "version": "0.4.9",
+  "download_url": "https://github.com/Alejandro-Sol0k/nova-browser-releases/releases/download/v0.4.9/NOVA-Browser-Setup-0.4.9.exe",
+  "sha256": "a14148da7948a6c5e08f974d707e81c6d5b0113b33ea1e342459fb3dfffbf1de",
   "mandatory": false,
-  "release_notes": "Cuarta versión pública de NOVA Browser."
+  "release_notes": "# NOVA Browser 0.4.9  Primera publicación automatizada de NOVA Browser mediante GitHub Actions.  ### Cambios - Integración del icono oficial de NOVA Browser. - Compilación optimizada para Windows. - Generación automatizada del instalador mediante Inno Setup. - Publicación del instalador y actualización del sistema de actualizaciones automáticas. - Verificación de integridad del instalador mediante SHA-256.  ### Instalación Descarga `NOVA-Browser-Setup-0.4.9.exe` desde los archivos de esta versión e instálalo en Windows.  ### Actualizaciones NOVA Browser utiliza un sistema de actualización automática que verifica la disponibilidad de nuevas versiones y valida la integridad de las descargas."
 }
