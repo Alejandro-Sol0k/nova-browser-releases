@@ -1,7 +1,7 @@
 {
-  "version": "0.5.4",
-  "download_url": "https://github.com/Alejandro-Sol0k/nova-browser-releases/releases/download/v0.5.4/NOVA-Browser-Setup-0.5.4.exe",
-  "sha256": "5376fd69005679c481912607eff81b00d9b15eb0ee392ea2e2e2448df86ea5ee",
+  "version": "0.5.5",
+  "download_url": "https://github.com/Alejandro-Sol0k/nova-browser-releases/releases/download/v0.5.5/NOVA-Browser-Setup-0.5.5.exe",
+  "sha256": "f0c631fb9d1b38f2d3eb7e653f640c7d69883d714679d9463693eb0100a355b0",
   "mandatory": false,
-  "release_notes": "Nova v0.5.4"
+  "release_notes": "Nova v0.5.5"
 }
