@@ -1,7 +1,7 @@
 {
-  "version": "0.5.6",
-  "download_url": "https://github.com/Alejandro-Sol0k/nova-browser-releases/releases/download/v0.5.6/NOVA-Browser-Setup-0.5.6.exe",
-  "sha256": "a3d3db11c94b69e175f7345b38cf84a03eec88bf0ef90d8609ee1a749a9fe702",
+  "version": "0.5.7",
+  "download_url": "https://github.com/Alejandro-Sol0k/nova-browser-releases/releases/download/v0.5.7/NOVA-Browser-Setup-0.5.7.exe",
+  "sha256": "43b9ffd09273e9c721834abb093481c58809fe8550a37a659e6918be9e9d9062",
   "mandatory": false,
   "release_notes": "# NOVA Browser — Release Notes  ## Mejoras de interfaz y experiencia de usuario  ### Panel de descargas - Rediseño visual del panel de descargas con un estilo más moderno, inspirado en navegadores actuales. - Mejor organización de los elementos mediante tarjetas individuales. - Incorporación de iconos identificativos según el tipo de archivo descargado. - Mejora de la presentación de nombres, estados y progreso de las descargas. - Diferenciación visual entre descargas completadas, fallidas y en curso.  ### Pestañas - Corrección de la alineación vertical del botón de cierre de pestañas. - Ajustes visuales para mejorar la consistencia de la barra de pestañas.  ### Correcciones del sistema de foco - Mejoras en la gestión del foco de la ventana principal mediante Windows y WebView2. - Corrección del problema que impedía escribir en los campos de texto del menú de configuración después de interactuar con contenido multimedia. - Mejora de la recuperación del foco al interactuar con los controles de la interfaz.  ## Objetivo de esta versión  Mejorar la experiencia de uso de NOVA mediante una interfaz de descargas más moderna, una barra de pestañas mejor alineada y una gestión del foco más consistente al interactuar con páginas web y menús internos."
 }
