@@ -1,7 +1,7 @@
 {
-  "version": "0.5.12",
-  "download_url": "https://github.com/Alejandro-Sol0k/nova-browser-releases/releases/download/v0.5.12/NOVA-Browser-Setup-0.5.12.exe",
-  "sha256": "d735942a012ae8660bde4b8adaf25db8cf60904924f741626c81b409cf8e65f8",
+  "version": "0.5.14",
+  "download_url": "https://github.com/Alejandro-Sol0k/nova-browser-releases/releases/download/v0.5.14/NOVA-Browser-Setup-0.5.14.exe",
+  "sha256": "c1129bc17087faee4136d50d4ce25d94063fd3ea666e2ac003d6f089a7334ec1",
   "mandatory": false,
-  "release_notes": "Nova v0.5.12"
+  "release_notes": "NOVA Browser 0.5.14  Novedades - Las descargas muestran el icono que Windows asocia a cada tipo de archivo (por ejemplo, el de WinRAR para un .rar). - La barra de direcciones muestra el icono (favicon) de cada sitio visitado en lugar de un reloj genérico. - El historial descarga el icono de los sitios visitados que no lo tenían guardado.  Mejoras - Los botones de la barra de herramientas son transparentes en reposo; el fondo aparece solo al pasar el cursor o pulsarlos. - La barra de direcciones tiene esquinas más suaves, borde más discreto en reposo y ancho máximo en pantallas grandes. - La pestaña activa tiene una línea de acento más larga y redondeada. - El panel de Apariencia muestra los temas en dos columnas, con la miniatura arriba y el tema seleccionado resaltado con el color de acento. - La página de nueva pestaña tiene un degradado sutil que se adapta al tema. - El historial muestra como máximo las 300 entradas más recientes. - Se reorganizó el código interno en módulos por función (sin cambios visibles).  Correcciones - La X de cerrar pestañas queda centrada respecto al texto de la pestaña. - El aviso de actualización se muestra por encima de la página y no queda oculto por ella."
 }
