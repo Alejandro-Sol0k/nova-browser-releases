@@ -1,7 +1,7 @@
 {
-  "version": "0.5.3",
-  "download_url": "https://github.com/Alejandro-Sol0k/nova-browser-releases/releases/download/v0.5.3/NOVA-Browser-Setup-0.5.3.exe",
-  "sha256": "5e739c7d307670ddc2678fbc4031892ceaad549c58abf179ca45d798bfdea04a",
+  "version": "0.5.4",
+  "download_url": "https://github.com/Alejandro-Sol0k/nova-browser-releases/releases/download/v0.5.4/NOVA-Browser-Setup-0.5.4.exe",
+  "sha256": "5376fd69005679c481912607eff81b00d9b15eb0ee392ea2e2e2448df86ea5ee",
   "mandatory": false,
-  "release_notes": "# NOVA Browser — Release Notes  ## Mejoras  ### Notificaciones de actualización - Se corrigió el comportamiento de las notificaciones de nuevas versiones. - El aviso de actualización ahora permanece visible hasta que el usuario interactúe con él. - Hacer clic fuera de la notificación ya no provoca su cierre automático. - Se mantienen las opciones para actualizar, posponer o consultar los detalles de la versión.  ### Protección de perfiles - Se reforzó el acceso a perfiles protegidos con contraseña. - Ahora se solicita la contraseña antes de abrir una ventana del perfil. - Se impide iniciar una nueva ventana si la contraseña no es correcta. - Se integró el desbloqueo directamente en el selector de perfiles. - Los perfiles sin contraseña mantienen su comportamiento habitual.  ## Seguridad y estabilidad - Se mejoró el control del flujo de autenticación de perfiles. - Se evita abrir sesiones de navegación antes de completar la autenticación. - Se corrigió el cierre prematuro de las notificaciones de actualización"
+  "release_notes": "Nova v0.5.4"
 }
