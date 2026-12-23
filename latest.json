@@ -1,7 +1,7 @@
 {
-  "version": "0.5.19",
-  "download_url": "https://github.com/Alejandro-Sol0k/nova-browser-releases/releases/download/v0.5.19/NOVA-Browser-Setup-0.5.19.exe",
-  "sha256": "b03c7941ef391e6ca5cbcd9a26fd44bbb3cde8df71ea38923da9d079be5a54ba",
+  "version": "0.5.20",
+  "download_url": "https://github.com/Alejandro-Sol0k/nova-browser-releases/releases/download/v0.5.20/NOVA-Browser-Setup-0.5.20.exe",
+  "sha256": "218df4273877253fded0258be6d783a4ada087624db81d5875d851a07962a49f",
   "mandatory": false,
-  "release_notes": "NOVA 0.5.19  La barra de direcciones ahora está centrada; los botones de navegación siguen a la izquierda. El selector de acento ya no tapa el nombre del color. Clic derecho en una pestaña: Nueva pestaña, Duplicar, Recargar, Cerrar, Cerrar las demás y Cerrar pestañas a la derecha. Mejor manejo al abrir paneles, para reducir el parpadeo al mostrar el menú."
+  "release_notes": "Audio por pestaña: aparece un icono de volumen junto al icono del sitio cuando la pestaña está reproduciendo. Un clic lo silencia y otro clic devuelve el sonido. Menú contextual: incluye «Silenciar pestaña» / «Activar sonido», «Silenciar sitio» (aplica a todas las pestañas del mismo dominio) y la memoria JavaScript exacta de esa pestaña, medida con Performance.getMetrics al abrir el menú. Cómo funciona el audio: detecta elementos <audio> y <video> y los silencia con muted. Cubre YouTube y la mayoría de reproductores web. No cubre Web Audio API ni WebRTC (llamadas en navegador, algunos juegos)."
 }
