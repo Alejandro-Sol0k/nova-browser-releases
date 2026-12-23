@@ -1,7 +1,7 @@
 {
-  "version": "0.5.20",
-  "download_url": "https://github.com/Alejandro-Sol0k/nova-browser-releases/releases/download/v0.5.20/NOVA-Browser-Setup-0.5.20.exe",
-  "sha256": "218df4273877253fded0258be6d783a4ada087624db81d5875d851a07962a49f",
+  "version": "0.5.22",
+  "download_url": "https://github.com/Alejandro-Sol0k/nova-browser-releases/releases/download/v0.5.22/NOVA-Browser-Setup-0.5.22.exe",
+  "sha256": "b6e3415ed9c4c637a0e188bc8d24779cf3108381a2e97e4bd3388c9d68eac24c",
   "mandatory": false,
-  "release_notes": "Audio por pestaña: aparece un icono de volumen junto al icono del sitio cuando la pestaña está reproduciendo. Un clic lo silencia y otro clic devuelve el sonido. Menú contextual: incluye «Silenciar pestaña» / «Activar sonido», «Silenciar sitio» (aplica a todas las pestañas del mismo dominio) y la memoria JavaScript exacta de esa pestaña, medida con Performance.getMetrics al abrir el menú. Cómo funciona el audio: detecta elementos <audio> y <video> y los silencia con muted. Cubre YouTube y la mayoría de reproductores web. No cubre Web Audio API ni WebRTC (llamadas en navegador, algunos juegos)."
+  "release_notes": "Nova v0.5.22"
 }
