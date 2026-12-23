@@ -1,7 +1,7 @@
 {
-  "version": "0.5.18",
-  "download_url": "https://github.com/Alejandro-Sol0k/nova-browser-releases/releases/download/v0.5.18/NOVA-Browser-Setup-0.5.18.exe",
-  "sha256": "35b76753acd584264e9150e9b02a825743f4b8be38354521e15a0b10ea8d2c38",
+  "version": "0.5.19",
+  "download_url": "https://github.com/Alejandro-Sol0k/nova-browser-releases/releases/download/v0.5.19/NOVA-Browser-Setup-0.5.19.exe",
+  "sha256": "b03c7941ef391e6ca5cbcd9a26fd44bbb3cde8df71ea38923da9d079be5a54ba",
   "mandatory": false,
-  "release_notes": "Gestión de perfiles (desde el menú de perfiles, botón «Gestionar perfiles»):  Renombrar: valida nombre vacío y duplicado. Cambiar contraseña: exige la contraseña actual; la nueva debe tener al menos 8 caracteres y repetirse igual. Quitar contraseña: también exige la actual. Va en un botón propio, así un campo vacío nunca borra la protección por accidente. Borrar definitivamente: exige escribir el nombre exacto del perfil. No funciona con el perfil abierto ni con «Personal». Es lo que usas si olvidas la contraseña: no hay recuperación posible, y así lo indica el texto de la pantalla. Si Windows bloquea archivos del perfil (porque tiene ventanas abiertas), el borrado se revierte y el perfil queda intacto. Trabajo e Invitado solo se crean en el primer inicio, así que si los borras, no reaparecen."
+  "release_notes": "NOVA 0.5.19  La barra de direcciones ahora está centrada; los botones de navegación siguen a la izquierda. El selector de acento ya no tapa el nombre del color. Clic derecho en una pestaña: Nueva pestaña, Duplicar, Recargar, Cerrar, Cerrar las demás y Cerrar pestañas a la derecha. Mejor manejo al abrir paneles, para reducir el parpadeo al mostrar el menú."
 }
