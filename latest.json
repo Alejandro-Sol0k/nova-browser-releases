@@ -1,7 +1,7 @@
 {
   "version": "0.5.26",
   "download_url": "https://github.com/Alejandro-Sol0k/nova-browser-releases/releases/download/v0.5.26/NOVA-Browser-Setup-0.5.26.exe",
-  "sha256": "819957fb8d0c389e0b69cf62e241a52f3828adf2e51c35e0bcffbde13128105c",
+  "sha256": "39e4b2dc70a860f591b8dac45c2e6faed91c4b91790556e29d5e08641e2be84c",
   "mandatory": false,
-  "release_notes": "NOVA Browser 0.5.26: autocompletado seguro, búsqueda, generador y exportación/importación cifrada de contraseñas. Ver docs/releases/v0.5.26.md."
+  "release_notes": "NOVA Browser 0.5.26 (versión de reemplazo): autocompletado con sugerencias elegidas por el usuario, contraseñas ocultas con ojo, copiar usuario y contraseña, detección de cuentas existentes y cambios de contraseña, bóveda protegida frente a escrituras concurrentes, exportación e importación cifrada. Ver docs/releases/v0.5.26.md."
 }
